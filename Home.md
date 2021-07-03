@@ -1,3 +1,3 @@
-Welcome to the Mito_DL wiki!
+Welcome to the MitoSplit-Net wiki!
 
-[Intro](https://github.com/LEB-EPFL/Mito_DL/wiki/Intro)
+[Intro](https://github.com/LEB-EPFL/MitoSplit-Net/wiki/Intro)
