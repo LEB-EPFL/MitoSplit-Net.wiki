@@ -20,7 +20,7 @@ conda install -c anaconda cudatoolkit=10.1
 'conda install -c anaconda cudatoolkit' This will give you the latest version (11.0 as of 210716) but, conda only support tensorflow 2.3 at the moment So you can see the toolkit you need here https://www.tensorflow.org/install/source
 For TensorFlow 2.3 it's 10.1.
 
-cuDNN
+**cuDNN**
 ```python
 conda install -c anaconda cudnn
 ```
