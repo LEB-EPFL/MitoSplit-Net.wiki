@@ -1,9 +1,13 @@
 Check all the requirements
 https://www.tensorflow.org/install/source
 
-For the most part I followed
-https://towardsdatascience.com/setting-up-tensorflow-gpu-with-cuda-and-anaconda-onwindows-2ee9c39b5c44
-But, I installed tensorflow-gpu using the conda install command
+Follow the steps in: https://towardsdatascience.com/setting-up-tensorflow-gpu-with-cuda-and-anaconda-onwindows-2ee9c39b5c44
+
+**Python 3.8**
+
+'''dos
+conda install python=3.8
+'''
 
 **CUDA 10.1**
 'conda install -c anaconda cudatoolkit' will give you the latest version (11.0 as of 210716) but, conda only support tensorflow 2.3 at the moment So you can see the toolkit you need here https://www.tensorflow.org/install/source
