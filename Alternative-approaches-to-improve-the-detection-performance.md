@@ -12,7 +12,8 @@ For the sake of clarity, the final version of each file in this repository inclu
   * normalized by the minimum and maximum values per frame.
 
 
-* 1. Calculate max intensity per image, resulting in a signal of event score over time.
+* Temporal median filter applied to each frame:
+  1. Calculate max intensity per image, resulting in a signal of event score over time.
   2. Apply a median filter to the event score signal.
   3. Perform Multi Otsu thresholding of the signal obtained in 2. This generates two thresholds that divides the event score signal in three classes of low, medium and high probability of containing a events of interest.
   4. Using the lowest threshold calculated in the previous step, binarize the event score signal. 
